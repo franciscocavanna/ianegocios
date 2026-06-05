@@ -1,0 +1,21 @@
+# Core de análisis y modelado
+pandas
+numpy
+scikit-learn
+
+# Visualización (Semana 2: EDA)
+matplotlib
+seaborn
+
+# Tests estadísticos para validar hipótesis (Semana 2)
+scipy
+
+# Interpretabilidad del modelo (Semana 3)
+shap
+
+# Entorno de notebooks
+jupyter
+ipykernel
+
+# Lectura de Excel si el dataset viene en .xlsx
+openpyxl

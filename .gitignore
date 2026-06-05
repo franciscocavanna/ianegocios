@@ -1,0 +1,17 @@
+# Entorno
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Datos derivados (los crudos en data/raw/ SÍ se versionan: copia pristina)
+data/processed/
+
+# Sistema / editor
+.DS_Store
+.vscode/
+.cursor/
